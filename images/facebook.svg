@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Facebook Icon</title>
+    <defs>
+        <path d="M32,1.766 L32,30.234 C32,31.21 31.208,32 30.234,32 L22.078,32 L22.078,19.608 L26.238,19.608 L26.862,14.778 L22.078,14.778 L22.078,11.696 C22.078,10.298 22.466,9.344 24.472,9.344 L27.032,9.344 L27.032,5.024 C26.588,4.966 25.07,4.832 23.304,4.832 C19.616,4.832 17.092,7.084 17.092,11.218 L17.092,14.778 L12.922,14.778 L12.922,19.608 L17.092,19.608 L17.092,32 L1.766,32 C0.792,32 0,31.21 0,30.234 L0,1.766 C0,0.792 0.792,0 1.766,0 L30.234,0 C31.208,0 32,0.792 32,1.766" id="path-1"></path>
+    </defs>
+    <g id="facebookIcon1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" transform="translate(-611.000000, -472.000000)">
+        <g id="facebookIcon2" transform="translate(611.000000, 472.000000)">
+            <g id="facebookIcon3">
+                <mask id="facebookIconMask" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="facebookIconFill" fill="#3B5998" xlink:href="#path-1"></use>
+            </g>
+        </g>
+    </g>
+</svg>

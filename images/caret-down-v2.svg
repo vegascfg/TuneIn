@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#1c203c">
+  <g id="caret-down" transform="translate(465 675)">
+    <rect id="Rectangle_1634" data-name="Rectangle 1634" width="24" height="24" transform="translate(-465 -675)" fill="#fff" opacity="0"/>
+    <path id="caret-down-2" data-name="caret-down" d="M22.627,7.186l-8.319,8.307L5.988,7.186a.594.594,0,0,0-.867,0L2.484,9.811a.619.619,0,0,0,0,.867l8.765,8.765,2.625,2.625a.619.619,0,0,0,.867,0l2.625-2.625,8.765-8.728a.619.619,0,0,0,0-.867L23.493,7.186a.594.594,0,0,0-.867,0Z" transform="translate(-467.307 -677.998)" fill="inherit" fill-rule="evenodd"/>
+  </g>
+</svg>

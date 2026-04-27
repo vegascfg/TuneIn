@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <title>Asset 1</title>
+    <g id="6fca2300-67d4-4926-95a1-b751e8f8d1e0" data-name="Layer 2">
+        <g id="70e4727c-9b26-4cbd-bfaa-b98286000a72" data-name="Layer 1">
+            <circle cx="12" cy="12" r="11" fill="#4d4d4d"/>
+            <path d="M12,0A12,12,0,1,0,24,12,12,12,0,0,0,12,0Zm0,23A11,11,0,1,1,23,12,11,11,0,0,1,12,23Z" fill="#fff"/>
+            <g id="3130500e-c657-4a95-ba66-e0b76299ba94" data-name="Icons/24px/Close">
+                <g id="58fe003e-dc2e-4b97-a914-0199cb76151a" data-name="↳Color">
+                    <g id="ef915a10-96c5-4ce2-bdef-7953a3ad4f12" data-name="Mask">
+                        <path id="9d79a631-68c0-483e-aa9b-9ac4c4968670" data-name="path-1" d="M13.64,12l3.51-3.5a.31.31,0,0,0,0-.42L15.91,6.84a.28.28,0,0,0-.41,0L12,10.34l-3.5-3.5a.29.29,0,0,0-.42,0L6.84,8.07a.29.29,0,0,0,0,.42l3.5,3.5L6.84,15.5a.28.28,0,0,0,0,.41l1.23,1.24a.31.31,0,0,0,.42,0L12,13.64l3.51,3.51a.3.3,0,0,0,.41,0l1.24-1.24a.3.3,0,0,0,0-.41Z" fill="#fff"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

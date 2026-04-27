@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Tumblr Icon</title>
+    <defs></defs>
+    <g id="tumblrIcon1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" transform="translate(-778.000000, -472.000000)">
+        <g id="tumblrIcon2" transform="translate(778.000000, 472.000000)">
+            <g id="tumblrIcon3" fill="#36465D">
+                <rect id="tumblrIconRectangle" x="0" y="0" width="32" height="32" rx="2"></rect>
+            </g>
+            <path d="M20.6406665,14.234267 L17.0273001,14.234267 L17.0273001,18.9370679 C17.0273001,19.7793831 17.1448325,20.2615671 18.3517993,20.2615671 L20.6406665,20.2615671 L20.6406665,23.8824676 C20.6406665,23.8824676 19.4336997,24 18.1107073,24 C14.9780181,24 13.4063996,22.0682503 13.4063996,19.9029427 L13.4063996,14.234267 L11,14.234267 L11,10.8619926 C13.8900904,10.6209005 14.1311824,8.44805885 14.3722744,7 L17.0273001,7 L17.0273001,10.6209005 L20.6406665,10.6209005 L20.6406665,14.234267 Z" id="tumblrIconPath" fill="#FFFFFF"></path>
+        </g>
+    </g>
+</svg>
